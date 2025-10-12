@@ -1,0 +1,27 @@
+<h1>Meus Links</h1>
+
+<%= link_to 'Novo Link', new_link_path,class: "botaoNovoLink" %>
+
+<table>
+  <thead>
+    <tr>
+      <th class="colunaTabela">Original URL</th>
+      <th class="colunaTabela">Link Encurtado</th>
+      <th class="colunaTabela">Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @links.each do |link| %>
+      <tr class="colunaLinhaTabela">
+        <td><%= link.original_url %></td>
+        <td>
+          <%= link_to short_url(link.short_code), short_url(link.short_code), target: "_blank" %>
+        </td>
+        <td>
+          <%= link_to 'Editar', edit_link_path(link) %>
+          <%= link_to 'Excluir', link_path(link), method: :delete, data: { confirm: "Tem certeza?" } %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>

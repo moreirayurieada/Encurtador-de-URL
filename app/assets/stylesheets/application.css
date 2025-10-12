@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Rock Salt', cursive;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://raw.githubusercontent.com/Gowee/nyancat-svg/main/nyancat.svg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Rock Salt', cursive;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #81c784;
+    border-radius: 1rem;
+    width: fit-content;
+    padding: 3rem 4rem;
+    background-color: rgba(255, 255, 255, 0.85); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.collumAllCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputTexto {
+    padding: 0.5em;
+    padding-left: 0.5em;
+    border-radius: 0.5em;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-family: 'Rock Salt', cursive;
+}
+
+.inputTexto:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+    outline: none;
+}
+
+.containerHome {
+    width: 20vw;
+}
+
+.input, .input input, .botao-submit, .botao-principal {
+    width: 100%;
+    font-family: 'Rock Salt', cursive;
+}
+
+.conteudoHomePage {
+    gap: 1rem;
+}
+
+.registro {
+    font-size: 0.85em;
+    color: #555;
+    font-family: 'Rock Salt', cursive;
+}
+
+.inputComTitulo {
+    align-items: start;
+}
+
+#confirmarCadastro,
+.marginTop {
+    margin-top: 1rem;
+}
+
+.botaoNovoLink {
+    background: #4CAF50;
+    text-decoration: none;
+    color: white;
+    padding: 0.6em 1.8em;
+    border-radius: 0.5em;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+    font-family: 'Rock Salt', cursive;
+    text-align: center;
+}
+
+.botaoNovoLink:hover {
+    background: #388E3C;
+    box-shadow: 0 6px 12px rgba(56, 142, 60, 0.4);
+}
+
+table {
+    margin-top: 1.5rem;
+    border-collapse: collapse;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    font-family: 'Rock Salt', cursive;
+}
+
+.colunaTabela {
+    padding: 0.8em 1.2em;
+    background: #4CAF50;
+    color: white;
+    font-weight: 500;
+    text-align: left;
+}
+
+.colunaLinhaTabela td {
+    border: 1px solid #e0e0e0;
+    padding: 0.6em 1em;
+    transition: background 0.2s ease;
+}
+
+.colunaLinhaTabela tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.colunaLinhaTabela tr:hover td {
+    background: #e8f5e9;
+}

@@ -1,0 +1,28 @@
+<h1 class="collumAllCenter">Criar Conta</h1>
+
+<%= form_with model: @user, url: sign_up_path, local: true, class: "collumAllCenter" do |form| %>
+  <div class="input collumAllCenter inputComTitulo">
+    <%= form.label :Email %>
+    <%= form.email_field :email_address, class: "inputTexto" %>
+    <%= form.object.errors.full_messages_for(:email_address).join(", ") %>
+  </div>
+
+  <div class="input collumAllCenter inputComTitulo">
+    <%= form.label :Senha %>
+    <%= form.password_field :password, class: "inputTexto" %>
+    <%= form.object.errors.full_messages_for(:password).join(", ") %>
+  </div>
+
+  <div class="input collumAllCenter inputComTitulo">
+    <%= form.label :'Confirmar Senha', class: "block text-sm font-medium" %>
+    <%= form.password_field :password_confirmation, class: "inputTexto" %>
+  </div>
+
+  <div class="botao-submit">
+    <%= form.submit "Cadastrar", class: "botao-principal", id: "confirmarCadastro" %>
+  </div>
+<% end %>
+
+<p class="registro">
+  Já tem conta? <%= link_to "Entrar", new_session_path, class: "link-principal" %>
+</p>

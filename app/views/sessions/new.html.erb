@@ -1,0 +1,35 @@
+<div class="containerHome">
+  <% if alert = flash[:alert] %>
+    <p id="alert"><%= alert %></p>
+  <% end %>
+
+  <% if notice = flash[:notice] %>
+    <p id="notice"><%= notice %></p>
+  <% end %>
+
+  <h1 class="collumAllCenter">Entrar</h1>
+
+  <%= form_with url: session_url, class: "conteudoHomePage collumAllCenter" do |form| %>
+    <div class="input">
+      <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", placeholder: "Digite seu e-mail", value: params[:email_address], class: "inputTexto" %>
+    </div>
+
+    <div class="input">
+      <%= form.password_field :password, required: true, autocomplete: "current-password", placeholder: "Digite sua senha", maxlength: 72, class: "inputTexto" %>
+    </div>
+
+    <div class="opções collumAllCenter">
+      <div class="botao-submit">
+        <%= form.submit "Entrar", class: "botao-principal" %>
+      </div>
+
+      <div class="esqueci-senha">
+        <%= link_to "Esqueceu a senha?", new_password_path, class: "link-secundário" %>
+      </div>
+
+      <p class="registro">
+        Não tem conta? <%= link_to "Crie uma agora", sign_up_path, class: "link-principal" %>
+      </p>
+    </div>
+  <% end %>
+</div>
